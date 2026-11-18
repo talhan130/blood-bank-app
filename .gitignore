@@ -2,4 +2,3 @@ node_modules
 dist
 backend/bloodbank
 backend/data.json
-backend/bloodbank.exe

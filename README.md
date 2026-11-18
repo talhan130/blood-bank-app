@@ -63,3 +63,19 @@ Data `backend/data.json` mein save hota hai (pehli dafa demo data khud ban jata 
 backend/   include/*.h (DSA + logic), src/main.cpp (API), Makefile
 frontend/  src/api.js (saari API calls), src/components/* (pages)
 ```
+
+## Share karna (ek link, free, card nahi)
+
+Backend `backend/public` folder se built React app bhi dikhata hai, to ek hi address par poori app chalti hai.
+
+1. Backend chalayein (Windows): `cd backend` phir `.\build.bat`
+2. Browser mein http://localhost:8080 kholein: poori app yahin chalti hai.
+3. Doosri terminal mein free tunnel chalayein:
+   ```
+   winget install -e --id Cloudflare.cloudflared
+   cloudflared tunnel --url http://localhost:8080
+   ```
+   Output mein `https://xxxx.trycloudflare.com` jaisa link aayega. Yeh kisi ko bhi bhej dein.
+4. Jab tak laptop on hai aur dono terminals khuli hain, tab tak link chalta hai. Har dafa naya link banta hai.
+
+Frontend mein badlav karein to dobara build karein: `cd frontend`, `npm run build`, phir `dist` folder ka content `backend/public` mein copy karein.

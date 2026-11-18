@@ -204,6 +204,11 @@ int main() {
         sendJson(res, arr);
     }));
 
+    // Serve the built React app (backend/public) so frontend + API live on ONE address
+    if (svr.set_mount_point("/", "./public")) {
+        std::cout << "Serving frontend from ./public" << std::endl;
+    }
+
     svr.set_error_handler([](const Request&, Response& res) {
         if (res.body.empty()) sendError(res, res.status, "Route not found");
     });

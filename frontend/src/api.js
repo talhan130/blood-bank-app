@@ -1,5 +1,6 @@
 // api.js - the ONLY place where the frontend talks to the C++ backend (via fetch)
-const BASE = import.meta.env.VITE_API_URL || "http://localhost:8080/api";
+// Dev (npm run dev): backend on localhost:8080. Production build: backend serves the site itself, so "/api" works.
+const BASE = import.meta.env.VITE_API_URL || (import.meta.env.DEV ? "http://localhost:8080/api" : "/api");
 
 async function request(path, options = {}) {
   let res;
