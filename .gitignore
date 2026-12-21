@@ -1,0 +1,16 @@
+*.exe
+*.o
+*.obj
+*.pdb
+*.db
+*.db.tmp
+*.log
+build/
+.vscode/
+.vs/
+.idea/
+.DS_Store
+BloodBank
+BloodBankServer
+BloodBankConsole
+Checks
