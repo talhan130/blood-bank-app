@@ -8,7 +8,11 @@ A C++17 desktop application for practising donor registration, blood stock track
 
 ## Run on Windows 10 or 11
 
-If you already have the Windows package, extract the entire ZIP to a writable folder. Keep **BloodBank.exe** and **BloodBankServer.exe** together. Double-click **BloodBank.exe**. It starts the server and closes it when the window exits.
+**[BloodBank-Windows-x64.zip](https://github.com/talhan130/blood-bank-app/raw/refs/heads/main/downloads/BloodBank-Windows-x64.zip)** · [View the ZIP on GitHub](downloads/BloodBank-Windows-x64.zip)
+
+Extract the entire ZIP to a writable folder. Keep **BloodBank.exe** and **BloodBankServer.exe** together. Double-click **BloodBank.exe**. It starts the server and closes it when the window exits.
+
+The package contains an unsigned 64-bit Windows build. The API and application logic passed tests on Linux. Native Windows startup remains unverified.
 
 To build from source, open PowerShell in the repository folder with a current MinGW-w64 C++17 compiler on your PATH. Run each command on one line.
 
